@@ -2,7 +2,7 @@
 
 # Rory Glenn
 
-<p><strong>Software engineer building developer tools, governed automation, and private-first applications.</strong></p>
+<p><strong>Full-stack software engineer building applications and developer tools with TypeScript and Python.</strong></p>
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/roryglenn/)
 [![Email](https://img.shields.io/badge/Email-Say%20hello-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:glennrory@gmail.com)
@@ -11,18 +11,19 @@
 
 ## About me
 
-I'm a software engineer based in New York City. I focus on workflows that are slow, repetitive, difficult to govern, or easy to get wrong—and turn them into tools that are fast, safe, and understandable.
+I'm based in New York City. My projects include a read-along app, local speech software and tools for testing and releasing code.
 
-- 💼 Software Engineer at Bank of America
+- 💼 Dev Ops at VAST Data
 - 🧰 Most often working in Python and TypeScript/Node.js
 - 🔭 Focused on developer experience, backend systems, automation, CI/release engineering, and applied AI
 - 🌱 Contributing to CPython, OpenTelemetry Collector, and Stripe CLI
 
-## Current flagship projects
+## Featured projects
 
 | Project | What it does |
 | --- | --- |
-| [LineLight](https://github.com/RoryGlenn/LineLight) | Private-first reading with synchronized highlighting, offline narration, PDFs, and audiobook workflows. |
+| [LineLight](https://github.com/RoryGlenn/LineLight) | A React and TypeScript reader that highlights text during narration and lets you jump to a word. In early alpha. |
+| [Voice Studio](https://github.com/RoryGlenn/voice-studio) | Local speech synthesis and resumable audiobook generation with automated checks and listening review. |
 | [commitment-issues](https://github.com/RoryGlenn/commitment-issues) | Advisory Git guardrails that catch expensive mistakes before commits and pushes. |
 
 ### commitment-issues
@@ -60,6 +61,7 @@ npx --no-install commitment-issues init --dry-run
 
 ## Open-source contributions
 
+- [Prefect #23692](https://github.com/PrefectHQ/prefect/pull/23692) · Fixed a Python CLI bug that could change text in JSON output. The maintainers merged the fix and regression tests.
 - [CPython pull requests](https://github.com/python/cpython/pulls?q=is%3Apr+author%3ARoryGlenn)
 - [OpenTelemetry Collector pull requests](https://github.com/open-telemetry/opentelemetry-collector/pulls?q=is%3Apr+author%3ARoryGlenn)
 - [Stripe CLI pull requests](https://github.com/stripe/stripe-cli/pulls?q=is%3Apr+author%3ARoryGlenn)
@@ -92,5 +94,5 @@ npx --no-install commitment-issues init --dry-run
 I'm especially interested in developer tools, automation, backend systems, applied AI, and open-source infrastructure. [Connect on LinkedIn](https://www.linkedin.com/in/roryglenn/) or [send me an email](mailto:glennrory@gmail.com).
 
 <div align="center">
-  <sub>Opinions are my own and do not represent Bank of America.</sub>
+  <sub>Opinions are my own and do not represent my employer.</sub>
 </div>
