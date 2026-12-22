@@ -16,7 +16,7 @@ I'm based in New York City. My projects include a read-along app, local speech s
 - 💼 Dev Ops at VAST Data
 - 🧰 Most often working in Python and TypeScript/Node.js
 - 🔭 Focused on developer experience, backend systems, automation, CI/release engineering, and applied AI
-- 🌱 Contributing to CPython, OpenTelemetry Collector, and Stripe CLI
+- I fixed a [JSON output bug in Prefect’s Python CLI](https://github.com/PrefectHQ/prefect/pull/23692). Maintainers have also merged my [websocket-client](https://github.com/websocket-client/websocket-client/pull/908) and [ffn](https://github.com/pmorissette/ffn/pull/196) patches.
 
 ## Featured projects
 
@@ -26,45 +26,34 @@ I'm based in New York City. My projects include a read-along app, local speech s
 | [Voice Studio](https://github.com/RoryGlenn/voice-studio) | Local speech synthesis and resumable audiobook generation with automated checks and listening review. |
 | [commitment-issues](https://github.com/RoryGlenn/commitment-issues) | Advisory Git guardrails that catch expensive mistakes before commits and pushes. |
 
-### commitment-issues
+**[Play Price Prophet](https://roryglenn.github.io/PriceProphet/)** · [Source](https://github.com/RoryGlenn/PriceProphet)
 
-[![npm version](https://img.shields.io/npm/v/commitment-issues.svg)](https://www.npmjs.com/package/commitment-issues)
-[![CI](https://github.com/RoryGlenn/commitment-issues/actions/workflows/ci.yml/badge.svg)](https://github.com/RoryGlenn/commitment-issues/actions/workflows/ci.yml)
-[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](https://github.com/RoryGlenn/commitment-issues/blob/main/LICENSE)
+A React and TypeScript game that generates simulated price charts. Choose a time horizon, make a prediction and see how you did.
 
-Advisory Git guardrails for JavaScript and TypeScript. Catch lint and formatting
-problems before the first push, then run an explicit fix when the repository
-state is safe. Local and telemetry-free; CI remains authoritative.
+<details>
+<summary>Other pull requests</summary>
+
+- [CPython pull requests](https://github.com/python/cpython/pulls?q=is%3Apr+author%3ARoryGlenn)
+- [OpenTelemetry Collector pull requests](https://github.com/open-telemetry/opentelemetry-collector/pulls?q=is%3Apr+author%3ARoryGlenn)
+- [Stripe CLI pull requests](https://github.com/stripe/stripe-cli/pulls?q=is%3Apr+author%3ARoryGlenn)
+
+</details>
+
+## Commitment Issues in action
+
+See a lint warning and apply an explicit fix before pushing. [Quickstart](https://github.com/RoryGlenn/commitment-issues#quickstart) · [Try it in a disposable repository](https://github.com/RoryGlenn/commitment-issues/blob/main/docs/try-it-safely.md)
 
 [![Commitment Issues demo showing advisory feedback and an explicit safe fix](https://raw.githubusercontent.com/RoryGlenn/commitment-issues/main/assets/demo.gif)](https://github.com/RoryGlenn/commitment-issues#quickstart)
-
-Preview setup in your project:
-
-```bash
-npm install -D commitment-issues eslint@^9 prettier@^3
-npx --no-install commitment-issues init --dry-run
-```
-
-[Quickstart](https://github.com/RoryGlenn/commitment-issues#quickstart) ·
-[Try it in a disposable repository](https://github.com/RoryGlenn/commitment-issues/blob/main/docs/try-it-safely.md)
 
 ## Selected completed work
 
 | Project | What it demonstrates |
 | --- | --- |
 | [MasterAgent](https://github.com/RoryGlenn/MasterAgent) (archived) | Permission checks, verification, and audit trails for automation across developer and enterprise systems. |
-| [Price Prophet](https://github.com/RoryGlenn/PriceProphet) | React, TypeScript, market-data simulation, and a deployed GitHub Pages experience. |
 | [YouTube ClickBait Filter](https://github.com/RoryGlenn/YoutubeClickBaitFilter) | A privacy-first Chrome extension with local content filtering. |
 | [SnoopLog](https://github.com/RoryGlenn/SnoopLog) | Python decorators and runtime instrumentation for debugging and observability. |
 | [Google Jobs Scraper](https://github.com/RoryGlenn/Google-Jobs-Scraper) | Python automation, data collection, and job-market analysis. |
 | [Recession Detection](https://github.com/RoryGlenn/RecessionDetection) | Time-series analysis and economic regime detection. |
-
-## Open-source contributions
-
-- [Prefect #23692](https://github.com/PrefectHQ/prefect/pull/23692) · Fixed a Python CLI bug that could change text in JSON output. The maintainers merged the fix and regression tests.
-- [CPython pull requests](https://github.com/python/cpython/pulls?q=is%3Apr+author%3ARoryGlenn)
-- [OpenTelemetry Collector pull requests](https://github.com/open-telemetry/opentelemetry-collector/pulls?q=is%3Apr+author%3ARoryGlenn)
-- [Stripe CLI pull requests](https://github.com/stripe/stripe-cli/pulls?q=is%3Apr+author%3ARoryGlenn)
 
 ## Toolbox
 
